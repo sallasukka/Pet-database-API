@@ -1,0 +1,48 @@
+## .NET build files
+bin/
+obj/
+out/
+
+## User-specific files
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+## VS Code
+.vscode/
+*.code-workspace
+
+## Rider / JetBrains
+.idea/
+
+## Logs
+*.log
+
+## Environment files
+*.env
+
+## SQLite database files
+*.db
+*.db-shm
+*.db-wal
+
+## ASP.NET Core generated files
+appsettings.Development.json
+appsettings.Local.json
+
+## Optional: ignore launchSettings.json (local only)
+Properties/launchSettings.json
+
+## Temporary files
+*.tmp
+*.temp
+*.bak
+
+## OS-specific
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
