@@ -19,4 +19,4 @@ How to use:
 - dotnet restore
 - dotnet run
 
-Swagger UI available at http://localhost:<port>/swagger
+Swagger UI available at http://localhost:port/swagger
