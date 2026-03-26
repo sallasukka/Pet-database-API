@@ -1,4 +1,4 @@
-Pet database API is simple .NET minimal API project for managing pet and owner information using a SQLite database.
+Pet database API is simple .NET minimal API project for managing pet and owner information using a SQLite database. 
 
 Features:
 - Add new owners (name + phone number)
@@ -20,3 +20,5 @@ How to use:
 - dotnet run
 
 Swagger UI available at http://localhost:port/swagger
+
+(Program1.cs is another version of the same database)
